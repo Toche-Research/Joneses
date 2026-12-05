@@ -1,0 +1,14 @@
+moll_na2000_T200_dt0.25_2-1: 800 time steps
+γ=2 θ=1.0: steady states s(2%)=0.202453 s(3%)=0.213754 (24 s)
+    it   1: max relative gap 1.48e-02 (K at t = 7.00, C at t = 0.00)
+    it   2: max relative gap 5.21e-05 (K at t = 46.00, C at t = 0.00)
+    it   3: max relative gap 1.03e-07 (K at t = 32.00, C at t = 34.25)
+    final gap 1.03e-10 after 3 iterations (0 step halvings)
+  lp         3 it, 67 s (Jacobian 35 s): s - s0 (pp), years 0..10: -0.079 0.168 0.209 0.216 0.212 0.198 0.187 0.176 0.157 0.131 0.111
+    it   1: max relative gap 6.01e-02 (K at t = 26.75, C at t = 0.00)
+    it   2: max relative gap 2.45e-03 (K at t = 39.00, C at t = 0.00)
+    it   3: max relative gap 3.66e-05 (K at t = 33.25, C at t = 37.75)
+    it   4: max relative gap 4.63e-07 (K at t = 31.25, C at t = 35.75)
+    it   5: max relative gap 5.57e-09 (K at t = 31.25, C at t = 0.00)
+    final gap 6.62e-11 after 5 iterations (0 step halvings)
+  permanent  5 it, 66 s (Jacobian 28 s): s - s0 (pp), years 0..10: -1.425 -1.096 -0.809 -0.558 -0.339 -0.147 0.019 0.164 0.291 0.401 0.496

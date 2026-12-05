@@ -1,0 +1,7 @@
+  γ=4 θ=0 ν=Inf ku  : year-0 saving response per point of growth, λ = 0.03/0.05/0.07/0.1/0.15/0.2/0.3/0.5/1.0/2.0: -2.296 -2.074 -1.886 -1.655 -1.363 -1.149 -0.857 -0.539 -0.236 -0.076
+  check ν=Inf: max |reference − baseline| = 0.00e+00 (K), 0.00e+00 (C)
+γ=4 θ=0 dt=0.0625 T=200: done in 284 s (Jacobian 272 s). Compare the λ = 0.03 column with the year-0 change of Table S19, panel B (permanent rise of one point, nonlinear).
+
+real	4m49.975s
+user	4m43.167s
+sys	0m7.663s

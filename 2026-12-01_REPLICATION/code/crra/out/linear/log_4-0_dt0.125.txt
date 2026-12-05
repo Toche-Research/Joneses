@@ -1,0 +1,1 @@
+γ=4 θ=0 dt=0.125 T=100: done in 91 s (Jacobian 89 s)

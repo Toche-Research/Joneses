@@ -1,0 +1,117 @@
+TwoStd: lam = 0.1, sigma = 0.157, q = 0.0201; growth distance 7.82; saving D 10.2; five-year slope 0.237, ten-year 0.332
+TwoStd: lam = 0.15, sigma = 0.222, q = 0.0233; growth distance 4.90; saving D 16.2; five-year slope 0.199, ten-year 0.308
+TwoStd: lam = 0.2, sigma = 0.290, q = 0.0266; growth distance 3.60; saving D 23.2; five-year slope 0.176, ten-year 0.303
+TwoStd: lam = 0.3, sigma = 0.430, q = 0.0330; growth distance 4.63; saving D 31.4; five-year slope 0.161, ten-year 0.318
+TwoStd: lam = 0.5, sigma = 0.719, q = 0.0454; growth distance 11.60; saving D 32.7; five-year slope 0.182, ten-year 0.370
+TwoHalf: lam = 0.1, sigma = 0.129, q = 0.0204; growth distance 7.85; saving D 12.7; five-year slope 0.472, ten-year 0.638
+TwoHalf: lam = 0.15, sigma = 0.181, q = 0.0232; growth distance 5.16; saving D 22.5; five-year slope 0.448, ten-year 0.619
+TwoHalf: lam = 0.2, sigma = 0.237, q = 0.0261; growth distance 3.72; saving D 32.1; five-year slope 0.429, ten-year 0.610
+TwoHalf: lam = 0.3, sigma = 0.358, q = 0.0321; growth distance 3.80; saving D 44.9; five-year slope 0.409, ten-year 0.607
+TwoHalf: lam = 0.5, sigma = 0.626, q = 0.0442; growth distance 8.52; saving D 51.9; five-year slope 0.401, ten-year 0.625
+TwoRel: lam = 0.1, sigma = 0.100, q = 0.0220; growth distance 7.62; saving D 82.8; five-year slope 0.762, ten-year 1.013
+TwoRel: lam = 0.15, sigma = 0.138, q = 0.0241; growth distance 5.35; saving D 94.8; five-year slope 0.751, ten-year 1.002
+TwoRel: lam = 0.2, sigma = 0.182, q = 0.0266; growth distance 3.91; saving D 106.1; five-year slope 0.742, ten-year 0.994
+TwoRel: lam = 0.3, sigma = 0.277, q = 0.0318; growth distance 3.21; saving D 122.7; five-year slope 0.726, ten-year 0.985
+TwoRel: lam = 0.5, sigma = 0.503, q = 0.0429; growth distance 5.76; saving D 137.1; five-year slope 0.708, ten-year 0.980
+TwoRelNu0.005: lam = 0.1, sigma = 0.148, q = 0.0196; growth distance 8.10; saving D 87.6; five-year slope 0.357, ten-year 0.520
+TwoRelNu0.005: lam = 0.15, sigma = 0.209, q = 0.0228; growth distance 5.14; saving D 121.1; five-year slope 0.317, ten-year 0.490
+TwoRelNu0.005: lam = 0.2, sigma = 0.274, q = 0.0262; growth distance 3.70; saving D 145.9; five-year slope 0.294, ten-year 0.481
+TwoRelNu0.005: lam = 0.3, sigma = 0.410, q = 0.0328; growth distance 4.38; saving D 166.4; five-year slope 0.278, ten-year 0.491
+TwoRelNu0.005: lam = 0.5, sigma = 0.694, q = 0.0454; growth distance 10.94; saving D 152.6; five-year slope 0.292, ten-year 0.536
+           economy  gamma  theta     nu  halflife  keepingup     q0   lam  halflife_growth  sigma      q  objective_growth  objective_growth_baseline        D  D_baseline  trend_share_growth_var
+0           TwoStd    2.0    0.0    inf     0.000       True  0.019  0.20            3.466  0.290  0.027             3.599                     48.767   23.189      36.611                   0.241
+1          TwoHalf    2.0    0.5    inf     0.000       True  0.018  0.20            3.466  0.237  0.026             3.717                     43.661   32.102      22.743                   0.184
+2       TwoHalfOff    2.0    0.5    inf     0.000      False  0.018  0.20            3.466  0.245  0.027             3.494                     52.038   10.922      39.462                   0.198
+3           TwoRel    2.0    1.0    inf     0.000       True  0.018  0.30            2.310  0.277  0.032             3.209                     36.883  122.733      79.667                   0.166
+4        TwoRelOff    2.0    1.0    inf     0.000      False  0.018  0.30            2.310  0.296  0.040             2.866                     55.629   18.162      44.990                   0.190
+5        TwoRelNu3    2.0    1.0  3.000     0.230       True  0.019  0.30            2.310  0.265  0.035             3.100                     35.714  136.431     138.576                   0.152
+6        TwoRelNu1    2.0    1.0  1.000     0.680       True  0.019  0.30            2.310  0.249  0.035             3.116                     30.660  226.513     245.010                   0.138
+7      TwoRelNu0.5    2.0    1.0  0.500     1.333       True  0.018  0.30            2.310  0.237  0.033             3.149                     28.441  305.698     294.386                   0.128
+8      TwoRelNu0.3    2.0    1.0  0.300     2.166       True  0.017  0.30            2.310  0.234  0.030             3.165                     27.478  342.226     288.240                   0.125
+9      TwoRelNu0.2    2.0    1.0  0.200     3.151       True  0.016  0.30            2.310  0.237  0.029             3.305                     27.343  347.521     258.842                   0.128
+10    TwoRelNu0.15    2.0    1.0  0.150     4.077       True  0.015  0.50            1.386  0.446  0.038             3.308                     27.728  358.898     228.076                   0.212
+11     TwoRelNu0.1    2.0    1.0  0.100     5.776       True  0.014  0.50            1.386  0.477  0.038             3.338                     29.019  333.599     176.746                   0.234
+12    TwoRelNu0.07    2.0    1.0  0.070     7.702       True  0.013  0.30            2.310  0.283  0.028             3.451                     30.843  285.397     130.894                   0.169
+13    TwoRelNu0.05    2.0    1.0  0.050     9.902       True  0.012  0.30            2.310  0.306  0.029             3.322                     33.061  259.435      92.841                   0.190
+14   TwoRelNu0.035    2.0    1.0  0.035    12.603       True  0.012  0.30            2.310  0.330  0.030             3.261                     35.751  235.134      61.490                   0.213
+15   TwoRelNu0.025    2.0    1.0  0.025    15.403       True  0.012  0.30            2.310  0.351  0.030             3.338                     38.365  216.058      40.868                   0.233
+16   TwoRelNu0.015    2.0    1.0  0.015    19.804       True  0.012  0.30            2.310  0.377  0.032             3.648                     41.958  193.714      22.778                   0.258
+17    TwoRelNu0.01    2.0    1.0  0.010    23.105       True  0.012  0.20            3.466  0.261  0.026             3.831                     44.217  157.694      15.687                   0.216
+18   TwoRelNu0.005    2.0    1.0  0.005    27.726       True  0.012  0.20            3.466  0.274  0.026             3.699                     46.815  145.872      10.609                   0.231
+19   TwoRelNu0.002    2.0    1.0  0.002    31.507       True  0.012  0.20            3.466  0.282  0.026             3.641                     48.531  138.076       8.790                   0.241
+20   TwoRelNu0.001    2.0    1.0  0.001    33.007       True  0.012  0.20            3.466  0.285  0.027             3.626                     49.126  135.332       8.419                   0.244
+21         FourStd    4.0    0.0    inf     0.000       True  0.018  0.20            3.466  0.427  0.027             3.625                     62.317   89.464     147.231                   0.376
+22        FourHalf    4.0    0.5    inf     0.000       True  0.014  0.20            3.466  0.334  0.027             3.577                     54.576   35.982      54.656                   0.291
+23     FourHalfOff    4.0    0.5    inf     0.000      False  0.014  0.15            4.621  0.316  0.027             3.644                     72.556  115.301     185.563                   0.357
+24         FourRel    4.0    1.0    inf     0.000       True  0.012  0.30            2.310  0.302  0.031             3.339                     39.430  151.895      87.203                   0.192
+25      FourRelOff    4.0    1.0    inf     0.000      False  0.012  0.50            1.386  0.743  0.042             4.954                     85.884  266.629     265.026                   0.439
+26      FourRelNu3    4.0    1.0  3.000     0.230       True  0.019  0.30            2.310  0.260  0.036             3.058                     33.422  237.429     288.415                   0.148
+27      FourRelNu1    4.0    1.0  1.000     0.680       True  0.019  0.30            2.310  0.225  0.034             3.215                     25.935  523.018     563.005                   0.118
+28    FourRelNu0.5    4.0    1.0  0.500     1.333       True  0.017  0.30            2.310  0.204  0.030             3.223                     20.720  708.462     670.619                   0.100
+29    FourRelNu0.3    4.0    1.0  0.300     2.166       True  0.015  0.50            1.386  0.358  0.035             2.977                     18.450  794.244     680.217                   0.153
+30    FourRelNu0.2    4.0    1.0  0.200     3.151       True  0.014  0.50            1.386  0.370  0.033             3.285                     18.554  788.536     627.185                   0.160
+31   FourRelNu0.15    4.0    1.0  0.150     4.077       True  0.013  0.50            1.386  0.394  0.033             3.472                     19.662  752.951     555.150                   0.176
+32    FourRelNu0.1    4.0    1.0  0.100     5.776       True  0.011  0.50            1.386  0.451  0.034             3.334                     22.651  677.995     419.824                   0.216
+33   FourRelNu0.07    4.0    1.0  0.070     7.702       True  0.011  0.50            1.386  0.517  0.037             3.136                     26.853  607.310     292.687                   0.263
+34   FourRelNu0.05    4.0    1.0  0.050     9.902       True  0.011  0.50            1.386  0.585  0.040             3.611                     32.314  547.797     188.282                   0.310
+35  FourRelNu0.035    4.0    1.0  0.035    12.603       True  0.011  0.30            2.310  0.375  0.030             3.274                     39.278  517.898     107.479                   0.256
+36  FourRelNu0.025    4.0    1.0  0.025    15.403       True  0.011  0.30            2.310  0.416  0.032             3.613                     45.996  502.170      59.574                   0.294
+37  FourRelNu0.015    4.0    1.0  0.015    19.804       True  0.011  0.20            3.466  0.317  0.027             3.660                     54.682  459.842      23.293                   0.281
+38   FourRelNu0.01    4.0    1.0  0.010    23.105       True  0.011  0.20            3.466  0.340  0.028             3.586                     59.801  455.158      11.866                   0.308
+39  FourRelNu0.005    4.0    1.0  0.005    27.726       True  0.011  0.20            3.466  0.369  0.029             3.707                     65.483  446.574       6.855                   0.338
+40  FourRelNu0.002    4.0    1.0  0.002    31.507       True  0.011  0.20            3.466  0.388  0.029             3.905                     69.198  438.230       7.928                   0.359
+41  FourRelNu0.001    4.0    1.0  0.001    33.007       True  0.011  0.20            3.466  0.395  0.029             3.996                     70.495  434.742       9.126                   0.366
+          economy  gamma  theta     nu    R5  slope5    sd5  slope10   sd10  slope5_baseline  slope10_baseline
+0          TwoStd    2.0    0.0    inf  1000   0.175  0.024    0.302  0.035            0.436             0.623
+1         TwoHalf    2.0    0.5    inf  1000   0.428  0.023    0.608  0.033            0.561             0.789
+2          TwoRel    2.0    1.0    inf  1000   0.724  0.022    0.983  0.031            0.765             1.047
+3   TwoRelNu0.005    2.0    1.0  0.005  1000   0.292  0.032    0.479  0.047            0.517             0.766
+4   TwoRelNu0.001    2.0    1.0  0.001  1000   0.243  0.032    0.418  0.047            0.493             0.731
+5         FourStd    4.0    0.0    inf  1000  -0.433  0.030   -0.395  0.043            0.223             0.331
+6        FourHalf    4.0    0.5    inf  1000  -0.010  0.026    0.092  0.038            0.360             0.527
+7         FourRel    4.0    1.0    inf  1000   0.712  0.023    0.978  0.033            0.754             1.044
+8  FourRelNu0.005    4.0    1.0  0.005  1000  -0.273  0.051   -0.167  0.076            0.320             0.515
+9  FourRelNu0.001    4.0    1.0  0.001  1000  -0.404  0.051   -0.321  0.076            0.277             0.449
+                          check         economy         value
+0   sigma0_reproduces_stored_lp          TwoStd  2.775558e-16
+1   sigma0_reproduces_stored_lp         TwoHalf  2.220446e-16
+2   sigma0_reproduces_stored_lp      TwoHalfOff  2.498002e-16
+3   sigma0_reproduces_stored_lp          TwoRel  3.053113e-16
+4   sigma0_reproduces_stored_lp       TwoRelOff  2.498002e-16
+5   sigma0_reproduces_stored_lp       TwoRelNu3  4.718448e-16
+6   sigma0_reproduces_stored_lp       TwoRelNu1  1.942890e-16
+7   sigma0_reproduces_stored_lp     TwoRelNu0.5  2.220446e-16
+8   sigma0_reproduces_stored_lp     TwoRelNu0.3  4.996004e-16
+9   sigma0_reproduces_stored_lp     TwoRelNu0.2  2.775558e-16
+10  sigma0_reproduces_stored_lp    TwoRelNu0.15  3.330669e-16
+11  sigma0_reproduces_stored_lp     TwoRelNu0.1  3.330669e-16
+12  sigma0_reproduces_stored_lp    TwoRelNu0.07  2.775558e-16
+13  sigma0_reproduces_stored_lp    TwoRelNu0.05  3.608225e-16
+14  sigma0_reproduces_stored_lp   TwoRelNu0.035  2.775558e-16
+15  sigma0_reproduces_stored_lp   TwoRelNu0.025  2.220446e-16
+16  sigma0_reproduces_stored_lp   TwoRelNu0.015  4.440892e-16
+17  sigma0_reproduces_stored_lp    TwoRelNu0.01  3.608225e-16
+18  sigma0_reproduces_stored_lp   TwoRelNu0.005  2.498002e-16
+19  sigma0_reproduces_stored_lp   TwoRelNu0.002  1.942890e-16
+20  sigma0_reproduces_stored_lp   TwoRelNu0.001  1.665335e-16
+21  sigma0_reproduces_stored_lp         FourStd  1.457168e-16
+22  sigma0_reproduces_stored_lp        FourHalf  2.081668e-16
+23  sigma0_reproduces_stored_lp     FourHalfOff  1.873501e-16
+24  sigma0_reproduces_stored_lp         FourRel  4.440892e-16
+25  sigma0_reproduces_stored_lp      FourRelOff  1.110223e-16
+26  sigma0_reproduces_stored_lp      FourRelNu3  3.330669e-16
+27  sigma0_reproduces_stored_lp      FourRelNu1  2.567391e-16
+28  sigma0_reproduces_stored_lp    FourRelNu0.5  1.942890e-16
+29  sigma0_reproduces_stored_lp    FourRelNu0.3  5.551115e-16
+30  sigma0_reproduces_stored_lp    FourRelNu0.2  2.220446e-16
+31  sigma0_reproduces_stored_lp   FourRelNu0.15  2.220446e-16
+32  sigma0_reproduces_stored_lp    FourRelNu0.1  3.330669e-16
+33  sigma0_reproduces_stored_lp   FourRelNu0.07  2.775558e-16
+34  sigma0_reproduces_stored_lp   FourRelNu0.05  2.775558e-16
+35  sigma0_reproduces_stored_lp  FourRelNu0.035  2.498002e-16
+36  sigma0_reproduces_stored_lp  FourRelNu0.025  1.942890e-16
+37  sigma0_reproduces_stored_lp  FourRelNu0.015  1.942890e-16
+38  sigma0_reproduces_stored_lp   FourRelNu0.01  1.387779e-16
+39  sigma0_reproduces_stored_lp  FourRelNu0.005  1.942890e-16
+40  sigma0_reproduces_stored_lp  FourRelNu0.002  8.326673e-17
+41  sigma0_reproduces_stored_lp  FourRelNu0.001  1.665335e-16

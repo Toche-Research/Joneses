@@ -1,0 +1,3 @@
+calibration,na,T,dt,experiment,gamma,theta,converged,iterations,gap,ss_converged,K0,r0_ss,s0_ss,s0_c_ss,rT_ss,sT_ss,s_path_first,s_path_last,K_T_vs_ssT,C_T_vs_ssT,max_saving_identity_gap,mass_err,min_mass,top_mass,seconds_jacobian,seconds_total
+joneses,4000,200,0.25,lp,2.0,0.0,true,3,5.38e-10,true,0.180264920,0.08687751,0.17046871,0.17046871,0.08687751,0.17046871,0.16677933,0.17046721,-5.23e-06,9.63e-08,1.01e-04,7.70e-14,-0.00e+00,0.00e+00,59.3,114.4
+joneses,4000,200,0.25,permanent,2.0,0.0,false,12,2.36e-05,true,0.180264920,0.08687751,0.17046871,0.17046871,0.10627420,0.17064024,0.14665763,0.17065690,5.80e-05,-1.15e-06,2.46e-04,7.89e-14,-0.00e+00,0.00e+00,54.2,394.2

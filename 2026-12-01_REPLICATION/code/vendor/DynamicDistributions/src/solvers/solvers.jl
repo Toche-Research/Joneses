@@ -1,0 +1,22 @@
+# Solution algorithms, one directory per step and one file per algorithm.
+# Add or deprecate an algorithm: add/remove its file and its include line here.
+
+include("upwind/upwind.jl")
+include("upwind/generator.jl")
+include("hjb/hjb_common.jl")
+include("hjb/hjb_implicit.jl")
+include("hjb/hjb_explicit.jl")
+include("hjb/hjb_howard.jl")
+include("kfe/kfe_common.jl")
+include("kfe/kfe_fixed_row.jl")
+include("kfe/kfe_time_stepping.jl")
+include("equilibrium/equilibrium_common.jl")
+include("equilibrium/equilibrium_partial.jl")
+include("equilibrium/equilibrium_bisection_r.jl")
+include("equilibrium/equilibrium_relaxation_k.jl")
+include("transition/transition_common.jl")
+include("transition/transition_path_updates.jl")
+include("transition/transition_shocks.jl")
+include("transition/transition_mit_shock.jl")
+include("transition/transition_steady_state.jl")
+include("transition/transition_initial_distribution.jl")

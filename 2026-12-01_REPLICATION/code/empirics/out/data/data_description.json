@@ -1,0 +1,2050 @@
+{
+ "samples": [
+  {
+   "sample": "National saving",
+   "source": "GMD",
+   "frequency": "five-year averages",
+   "first": 1950,
+   "last": 2015,
+   "countries": 191,
+   "obs": 1824,
+   "mean_s": 21.204104934959464,
+   "sd_s": 11.974180734779337,
+   "mean_g": 1.935381557996606,
+   "sd_g": 3.2570786805015635
+  },
+  {
+   "sample": "Domestic saving",
+   "source": "GMD",
+   "frequency": "five-year averages",
+   "first": 1950,
+   "last": 2015,
+   "countries": 193,
+   "obs": 2070,
+   "mean_s": 17.787847806845537,
+   "sd_s": 20.32654853976853,
+   "mean_g": 1.839550222507261,
+   "sd_g": 3.5218697545714868
+  },
+  {
+   "sample": "Domestic saving",
+   "source": "PWT",
+   "frequency": "five-year averages",
+   "first": 1950,
+   "last": 2015,
+   "countries": 183,
+   "obs": 2077,
+   "mean_s": 17.132952486612275,
+   "sd_s": 17.82636584571094,
+   "mean_g": 1.9488161814353577,
+   "sd_g": 3.4142804052212434
+  },
+  {
+   "sample": "National saving",
+   "source": "GMD",
+   "frequency": "annual",
+   "first": 1950,
+   "last": 2023,
+   "countries": 193,
+   "obs": 9833,
+   "mean_s": 21.250441549545283,
+   "sd_s": 12.781885523424357,
+   "mean_g": 1.87825647957694,
+   "sd_g": 5.147802667661698
+  }
+ ],
+ "regions": [
+  {
+   "region": "East Asia and Pacific",
+   "code": "EAS",
+   "countries": 31,
+   "obs": 277,
+   "mean_s": 25.5383710740349,
+   "sd_s": 13.912405348988838,
+   "mean_g": 2.8356836293884475,
+   "sd_g": 3.0262787276227208
+  },
+  {
+   "region": "Europe and Central Asia",
+   "code": "ECS",
+   "countries": 49,
+   "obs": 437,
+   "mean_s": 23.49821071439359,
+   "sd_s": 7.5121530333232185,
+   "mean_g": 2.4217687573301743,
+   "sd_g": 3.3616613868080054
+  },
+  {
+   "region": "Latin America and Caribbean",
+   "code": "LCN",
+   "countries": 32,
+   "obs": 360,
+   "mean_s": 16.365551260432593,
+   "sd_s": 8.936075666948888,
+   "mean_g": 1.7079041537311945,
+   "sd_g": 2.5160723151801507
+  },
+  {
+   "region": "Middle East and North Africa",
+   "code": "MEA",
+   "countries": 21,
+   "obs": 201,
+   "mean_s": 25.76497852117154,
+   "sd_s": 13.463301836566737,
+   "mean_g": 1.2923878783402984,
+   "sd_g": 3.976858690979348
+  },
+  {
+   "region": "North America",
+   "code": "NAC",
+   "countries": 2,
+   "obs": 28,
+   "mean_s": 20.836859371428567,
+   "sd_s": 2.135309405067034,
+   "mean_g": 1.9646283548500003,
+   "sd_g": 0.9807173087745011
+  },
+  {
+   "region": "South Asia",
+   "code": "SAS",
+   "countries": 8,
+   "obs": 80,
+   "mean_s": 22.189213398333337,
+   "sd_s": 12.168035590316514,
+   "mean_g": 3.0700369715,
+   "sd_g": 2.061207909782507
+  },
+  {
+   "region": "Sub-Saharan Africa",
+   "code": "SSF",
+   "countries": 47,
+   "obs": 434,
+   "mean_s": 17.69384898454036,
+   "sd_s": 13.607412924560746,
+   "mean_g": 1.104317347388235,
+   "sd_g": 3.4610913696972494
+  },
+  {
+   "region": "Not classified",
+   "code": "none",
+   "countries": 1,
+   "obs": 7,
+   "mean_s": 32.19740022857143,
+   "sd_s": 3.0400964616648074,
+   "mean_g": 4.548130025714285,
+   "sd_g": 1.8268450919911077
+  }
+ ],
+ "countries": [
+  {
+   "iso": "ABW",
+   "country": "Aruba",
+   "region": "Latin America and Caribbean",
+   "first": 1985,
+   "last": 2015,
+   "obs": 7,
+   "mean_s": 25.525058738571428,
+   "mean_g": 2.215736930114286
+  },
+  {
+   "iso": "AFG",
+   "country": "Afghanistan",
+   "region": "South Asia",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 47.48417451666667,
+   "mean_g": 2.4859389564999996
+  },
+  {
+   "iso": "AGO",
+   "country": "Angola",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 22.299874839999998,
+   "mean_g": 1.6199850848
+  },
+  {
+   "iso": "ALB",
+   "country": "Albania",
+   "region": "Europe and Central Asia",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 24.933825224,
+   "mean_g": 2.6614258712499996
+  },
+  {
+   "iso": "ARE",
+   "country": "United Arab Emirates",
+   "region": "Middle East and North Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 35.485900225,
+   "mean_g": -1.73818363375
+  },
+  {
+   "iso": "ARG",
+   "country": "Argentina",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 16.492144528571426,
+   "mean_g": 0.8741092693285716
+  },
+  {
+   "iso": "ARM",
+   "country": "Armenia",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 13.238499458888889,
+   "mean_g": 3.798869250833333
+  },
+  {
+   "iso": "ATG",
+   "country": "Antigua and Barbuda",
+   "region": "Latin America and Caribbean",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": -2.2540450647407404,
+   "mean_g": 2.7422989890444445
+  },
+  {
+   "iso": "AUS",
+   "country": "Australia",
+   "region": "East Asia and Pacific",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 25.26364032857143,
+   "mean_g": 1.5037740970000002
+  },
+  {
+   "iso": "AUT",
+   "country": "Austria",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 27.677158757142863,
+   "mean_g": 2.893341608028571
+  },
+  {
+   "iso": "AZE",
+   "country": "Azerbaijan",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 25.000199506666664,
+   "mean_g": 1.6751616690000009
+  },
+  {
+   "iso": "BDI",
+   "country": "Burundi",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 19.51121964125,
+   "mean_g": -0.5615305808749999
+  },
+  {
+   "iso": "BEL",
+   "country": "Belgium",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 26.63419998571429,
+   "mean_g": 2.241283144857143
+  },
+  {
+   "iso": "BEN",
+   "country": "Benin",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 14.468012334545454,
+   "mean_g": 2.991545163095819
+  },
+  {
+   "iso": "BFA",
+   "country": "Burkina Faso",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 7.1379891199999985,
+   "mean_g": 2.5863399435200005
+  },
+  {
+   "iso": "BGD",
+   "country": "Bangladesh",
+   "region": "South Asia",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 19.442402812,
+   "mean_g": 2.1909313141
+  },
+  {
+   "iso": "BGR",
+   "country": "Bulgaria",
+   "region": "Europe and Central Asia",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 22.09644429,
+   "mean_g": 1.6124510844250002
+  },
+  {
+   "iso": "BHR",
+   "country": "Bahrain",
+   "region": "Middle East and North Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 24.417171008222223,
+   "mean_g": 0.4298913242222222
+  },
+  {
+   "iso": "BHS",
+   "country": "Bahamas",
+   "region": "Latin America and Caribbean",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 20.628836075555558,
+   "mean_g": 0.6955955650222221
+  },
+  {
+   "iso": "BIH",
+   "country": "Bosnia and Herzegovina",
+   "region": "Europe and Central Asia",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 13.525400194999998,
+   "mean_g": 3.5092163030000005
+  },
+  {
+   "iso": "BLR",
+   "country": "Belarus",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 26.918481766666662,
+   "mean_g": 2.4649747249999994
+  },
+  {
+   "iso": "BLZ",
+   "country": "Belize",
+   "region": "Latin America and Caribbean",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 14.727025020000001,
+   "mean_g": 2.3304867917250003
+  },
+  {
+   "iso": "BOL",
+   "country": "Bolivia",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 14.629138343809522,
+   "mean_g": 0.9473398913000001
+  },
+  {
+   "iso": "BRA",
+   "country": "Brazil",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 25.177005551428564,
+   "mean_g": 2.2688627251999995
+  },
+  {
+   "iso": "BRB",
+   "country": "Barbados",
+   "region": "Latin America and Caribbean",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 10.136828669030304,
+   "mean_g": 1.4751434377454546
+  },
+  {
+   "iso": "BRN",
+   "country": "Brunei",
+   "region": "East Asia and Pacific",
+   "first": 1985,
+   "last": 2015,
+   "obs": 7,
+   "mean_s": 58.1698256,
+   "mean_g": -1.1147580837142856
+  },
+  {
+   "iso": "BTN",
+   "country": "Bhutan",
+   "region": "South Asia",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 32.090669819,
+   "mean_g": 5.32069677
+  },
+  {
+   "iso": "BWA",
+   "country": "Botswana",
+   "region": "Sub-Saharan Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 27.85369911111111,
+   "mean_g": 3.202794377999999
+  },
+  {
+   "iso": "CAF",
+   "country": "Central African Republic",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 8.345666698,
+   "mean_g": -0.22945801319999995
+  },
+  {
+   "iso": "CAN",
+   "country": "Canada",
+   "region": "North America",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 20.6909671,
+   "mean_g": 1.8722820287000002
+  },
+  {
+   "iso": "CHE",
+   "country": "Switzerland",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 34.32509857142857,
+   "mean_g": 1.6522203206857142
+  },
+  {
+   "iso": "CHL",
+   "country": "Chile",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 18.221421639285715,
+   "mean_g": 2.2532749144285718
+  },
+  {
+   "iso": "CHN",
+   "country": "China",
+   "region": "East Asia and Pacific",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 41.50744171666667,
+   "mean_g": 8.0598532825
+  },
+  {
+   "iso": "CIV",
+   "country": "Ivory Coast",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 13.080488713190908,
+   "mean_g": 0.05413575618181815
+  },
+  {
+   "iso": "CMR",
+   "country": "Cameroon",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 16.579252622000002,
+   "mean_g": 0.9711322755999998
+  },
+  {
+   "iso": "COD",
+   "country": "Congo DR",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 23.421681959999997,
+   "mean_g": -2.0097684709999992
+  },
+  {
+   "iso": "COG",
+   "country": "Republic of the Congo",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 25.646925347499998,
+   "mean_g": 0.8108120084
+  },
+  {
+   "iso": "COL",
+   "country": "Colombia",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 19.469192760714286,
+   "mean_g": 2.015146533357143
+  },
+  {
+   "iso": "COM",
+   "country": "Comoros",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 15.6890139075,
+   "mean_g": 0.5106186879
+  },
+  {
+   "iso": "CPV",
+   "country": "Cape Verde",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 32.422834560000005,
+   "mean_g": 3.6437416327
+  },
+  {
+   "iso": "CRI",
+   "country": "Costa Rica",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 15.067584607142855,
+   "mean_g": 2.0938532529285716
+  },
+  {
+   "iso": "CYP",
+   "country": "Cyprus",
+   "region": "Europe and Central Asia",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 24.336783622051282,
+   "mean_g": 3.1216828344615375
+  },
+  {
+   "iso": "CZE",
+   "country": "Czech Republic",
+   "region": "Europe and Central Asia",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 26.606400079999997,
+   "mean_g": 2.552639014
+  },
+  {
+   "iso": "DEU",
+   "country": "Germany",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 28.919842942857137,
+   "mean_g": 2.9149614140000004
+  },
+  {
+   "iso": "DJI",
+   "country": "Djibouti",
+   "region": "Middle East and North Africa",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 32.33487136,
+   "mean_g": 0.38410821916666654
+  },
+  {
+   "iso": "DMA",
+   "country": "Dominica",
+   "region": "Latin America and Caribbean",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 17.040470459999998,
+   "mean_g": 2.497251130888889
+  },
+  {
+   "iso": "DNK",
+   "country": "Denmark",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 23.278471614285714,
+   "mean_g": 2.1168504322857147
+  },
+  {
+   "iso": "DOM",
+   "country": "Dominican Republic",
+   "region": "Latin America and Caribbean",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 17.75299010375,
+   "mean_g": 3.0458545564999993
+  },
+  {
+   "iso": "DZA",
+   "country": "Algeria",
+   "region": "Middle East and North Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 36.16499061818182,
+   "mean_g": 1.3115747245454545
+  },
+  {
+   "iso": "ECU",
+   "country": "Ecuador",
+   "region": "Latin America and Caribbean",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 15.217535987777778,
+   "mean_g": 1.187326639098889
+  },
+  {
+   "iso": "EGY",
+   "country": "Egypt",
+   "region": "Middle East and North Africa",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 19.17270976307692,
+   "mean_g": 2.4733323493846155
+  },
+  {
+   "iso": "ERI",
+   "country": "Eritrea",
+   "region": "Sub-Saharan Africa",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 24.558066351111112,
+   "mean_g": 2.922111925
+  },
+  {
+   "iso": "ESP",
+   "country": "Spain",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 22.1096302,
+   "mean_g": 2.745314984
+  },
+  {
+   "iso": "EST",
+   "country": "Estonia",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 24.357782999999998,
+   "mean_g": 2.4104751633333334
+  },
+  {
+   "iso": "ETH",
+   "country": "Ethiopia",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 18.389691754545456,
+   "mean_g": 2.231741829818182
+  },
+  {
+   "iso": "FIN",
+   "country": "Finland",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 26.577945600000003,
+   "mean_g": 2.562475211428571
+  },
+  {
+   "iso": "FJI",
+   "country": "Fiji",
+   "region": "East Asia and Pacific",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 14.107258792727272,
+   "mean_g": 1.9109778243636366
+  },
+  {
+   "iso": "FRA",
+   "country": "France",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 25.163271299999995,
+   "mean_g": 2.5151988422857143
+  },
+  {
+   "iso": "FSM",
+   "country": "Micronesia",
+   "region": "East Asia and Pacific",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 22.446413751999998,
+   "mean_g": 0.835741052
+  },
+  {
+   "iso": "GAB",
+   "country": "Gabon",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 41.54886224,
+   "mean_g": 0.4700360683000001
+  },
+  {
+   "iso": "GBR",
+   "country": "United Kingdom",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 17.8979088,
+   "mean_g": 2.0754773339428567
+  },
+  {
+   "iso": "GEO",
+   "country": "Georgia",
+   "region": "Europe and Central Asia",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 19.762451944000002,
+   "mean_g": 6.62652396
+  },
+  {
+   "iso": "GHA",
+   "country": "Ghana",
+   "region": "Sub-Saharan Africa",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 18.315691913846152,
+   "mean_g": 0.6472910304307693
+  },
+  {
+   "iso": "GIN",
+   "country": "Guinea",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 6.353700030750001,
+   "mean_g": 1.2102675395000002
+  },
+  {
+   "iso": "GMB",
+   "country": "Gambia",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 5.2397448437500005,
+   "mean_g": -0.36395551122500003
+  },
+  {
+   "iso": "GNB",
+   "country": "Guinea-Bissau",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 35.765842140000004,
+   "mean_g": 0.45815687987500014
+  },
+  {
+   "iso": "GNQ",
+   "country": "Equatorial Guinea",
+   "region": "Sub-Saharan Africa",
+   "first": 1985,
+   "last": 2015,
+   "obs": 7,
+   "mean_s": 26.719190528571424,
+   "mean_g": 4.274541078285714
+  },
+  {
+   "iso": "GRC",
+   "country": "Greece",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 18.557469672857145,
+   "mean_g": 2.5604758809999995
+  },
+  {
+   "iso": "GRD",
+   "country": "Grenada",
+   "region": "Latin America and Caribbean",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 18.94935004222222,
+   "mean_g": 2.9484981708888895
+  },
+  {
+   "iso": "GTM",
+   "country": "Guatemala",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 12.519640438095237,
+   "mean_g": 1.1988939548
+  },
+  {
+   "iso": "GUY",
+   "country": "Guyana",
+   "region": "Latin America and Caribbean",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 7.636646696333334,
+   "mean_g": 1.4087374978333334
+  },
+  {
+   "iso": "HKG",
+   "country": "Hong Kong",
+   "region": "East Asia and Pacific",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 30.905202999999997,
+   "mean_g": 3.8700103774000003
+  },
+  {
+   "iso": "HND",
+   "country": "Honduras",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 17.168332294285715,
+   "mean_g": 1.1066845414857145
+  },
+  {
+   "iso": "HRV",
+   "country": "Croatia",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 20.315233013333334,
+   "mean_g": 1.2427041532
+  },
+  {
+   "iso": "HTI",
+   "country": "Haiti",
+   "region": "Latin America and Caribbean",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 7.424134054545455,
+   "mean_g": -0.11594422872727274
+  },
+  {
+   "iso": "HUN",
+   "country": "Hungary",
+   "region": "Europe and Central Asia",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 24.30977044,
+   "mean_g": 2.412012114
+  },
+  {
+   "iso": "IDN",
+   "country": "Indonesia",
+   "region": "East Asia and Pacific",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 29.066829588636363,
+   "mean_g": 3.701851587090909
+  },
+  {
+   "iso": "IND",
+   "country": "India",
+   "region": "South Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 23.420406534285714,
+   "mean_g": 2.9176194432857137
+  },
+  {
+   "iso": "IRL",
+   "country": "Ireland",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 20.91422197857143,
+   "mean_g": 3.447793143571428
+  },
+  {
+   "iso": "IRN",
+   "country": "Iran",
+   "region": "Middle East and North Africa",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 33.120659683333336,
+   "mean_g": 1.5674510426666666
+  },
+  {
+   "iso": "IRQ",
+   "country": "Iraq",
+   "region": "Middle East and North Africa",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 16.643668552703122,
+   "mean_g": 1.9713549885500004
+  },
+  {
+   "iso": "ISL",
+   "country": "Iceland",
+   "region": "Europe and Central Asia",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 19.943706102222222,
+   "mean_g": 2.053267165866667
+  },
+  {
+   "iso": "ISR",
+   "country": "Israel",
+   "region": "Middle East and North Africa",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 22.096970969230767,
+   "mean_g": 2.8052945956923083
+  },
+  {
+   "iso": "ITA",
+   "country": "Italy",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 23.540669414285713,
+   "mean_g": 2.5244031591571425
+  },
+  {
+   "iso": "JAM",
+   "country": "Jamaica",
+   "region": "Latin America and Caribbean",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 14.551207006,
+   "mean_g": 0.7991520709
+  },
+  {
+   "iso": "JOR",
+   "country": "Jordan",
+   "region": "Middle East and North Africa",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 27.09671958166667,
+   "mean_g": 0.5895988270833332
+  },
+  {
+   "iso": "JPN",
+   "country": "Japan",
+   "region": "East Asia and Pacific",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 32.790300614285705,
+   "mean_g": 3.7177971681428565
+  },
+  {
+   "iso": "KAZ",
+   "country": "Kazakhstan",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 21.423811655555554,
+   "mean_g": 2.1433289859999998
+  },
+  {
+   "iso": "KEN",
+   "country": "Kenya",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 16.3353874,
+   "mean_g": 1.4565155597454544
+  },
+  {
+   "iso": "KGZ",
+   "country": "Kyrgyzstan",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 13.85434436,
+   "mean_g": 0.3219538199999999
+  },
+  {
+   "iso": "KHM",
+   "country": "Cambodia",
+   "region": "East Asia and Pacific",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 17.24196655,
+   "mean_g": 5.129919038333333
+  },
+  {
+   "iso": "KIR",
+   "country": "Kiribati",
+   "region": "East Asia and Pacific",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 26.936272967499995,
+   "mean_g": 0.03182692199999995
+  },
+  {
+   "iso": "KNA",
+   "country": "Saint Kitts and Nevis",
+   "region": "Latin America and Caribbean",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 19.63082575,
+   "mean_g": 3.853945751875
+  },
+  {
+   "iso": "KOR",
+   "country": "South Korea",
+   "region": "East Asia and Pacific",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 28.243437044615384,
+   "mean_g": 5.441917986461538
+  },
+  {
+   "iso": "KWT",
+   "country": "Kuwait",
+   "region": "Middle East and North Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 44.222777533333335,
+   "mean_g": -1.723763731111111
+  },
+  {
+   "iso": "LAO",
+   "country": "Laos",
+   "region": "East Asia and Pacific",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 13.585570215,
+   "mean_g": 4.094643577499999
+  },
+  {
+   "iso": "LBN",
+   "country": "Lebanon",
+   "region": "Middle East and North Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 6.3232964004999985,
+   "mean_g": 1.530080984425
+  },
+  {
+   "iso": "LBR",
+   "country": "Liberia",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 14.762991785444443,
+   "mean_g": -1.3230927116666669
+  },
+  {
+   "iso": "LBY",
+   "country": "Libya",
+   "region": "Middle East and North Africa",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 31.282485310000002,
+   "mean_g": 1.1412033021666665
+  },
+  {
+   "iso": "LCA",
+   "country": "Saint Lucia",
+   "region": "Latin America and Caribbean",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 11.517443177,
+   "mean_g": 2.3267626502500005
+  },
+  {
+   "iso": "LKA",
+   "country": "Sri Lanka",
+   "region": "South Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 21.566371914285714,
+   "mean_g": 3.035114834542857
+  },
+  {
+   "iso": "LSO",
+   "country": "Lesotho",
+   "region": "Sub-Saharan Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 34.63789134222222,
+   "mean_g": 2.1561919576666666
+  },
+  {
+   "iso": "LTU",
+   "country": "Lithuania",
+   "region": "Europe and Central Asia",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 16.31315992,
+   "mean_g": 5.1756133936
+  },
+  {
+   "iso": "LUX",
+   "country": "Luxembourg",
+   "region": "Europe and Central Asia",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 27.53548012,
+   "mean_g": 1.5723037747600002
+  },
+  {
+   "iso": "LVA",
+   "country": "Latvia",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 21.936966544444445,
+   "mean_g": 2.5702315133333333
+  },
+  {
+   "iso": "MAC",
+   "country": "Macau",
+   "region": "East Asia and Pacific",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 49.16313375,
+   "mean_g": 4.7548784049999995
+  },
+  {
+   "iso": "MAR",
+   "country": "Morocco",
+   "region": "Middle East and North Africa",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 18.623330007692307,
+   "mean_g": 1.7920362142153843
+  },
+  {
+   "iso": "MDA",
+   "country": "Moldova",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 21.47793323111111,
+   "mean_g": 0.69379758
+  },
+  {
+   "iso": "MDG",
+   "country": "Madagascar",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 15.05890079,
+   "mean_g": -1.0689315711160001
+  },
+  {
+   "iso": "MDV",
+   "country": "Maldives",
+   "region": "South Asia",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 15.715082795,
+   "mean_g": 4.520655106
+  },
+  {
+   "iso": "MEX",
+   "country": "Mexico",
+   "region": "Latin America and Caribbean",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 21.40962505,
+   "mean_g": 0.64585923845
+  },
+  {
+   "iso": "MHL",
+   "country": "Marshall Islands",
+   "region": "East Asia and Pacific",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 18.681805086666664,
+   "mean_g": 1.4691696468
+  },
+  {
+   "iso": "MKD",
+   "country": "Macedonia",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 18.757051744444446,
+   "mean_g": 1.215670870866667
+  },
+  {
+   "iso": "MLI",
+   "country": "Mali",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 10.739089956363635,
+   "mean_g": 1.4762358228545456
+  },
+  {
+   "iso": "MLT",
+   "country": "Malta",
+   "region": "Middle East and North Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 26.506887379999995,
+   "mean_g": 4.7360963719999996
+  },
+  {
+   "iso": "MMR",
+   "country": "Myanmar",
+   "region": "East Asia and Pacific",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 8.312608922714285,
+   "mean_g": 3.930969233142857
+  },
+  {
+   "iso": "MNE",
+   "country": "Montenegro",
+   "region": "Europe and Central Asia",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 6.09865017,
+   "mean_g": 2.9109764150000004
+  },
+  {
+   "iso": "MNG",
+   "country": "Mongolia",
+   "region": "East Asia and Pacific",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 24.34027400375,
+   "mean_g": 2.92856216575
+  },
+  {
+   "iso": "MOZ",
+   "country": "Mozambique",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 16.5447748675,
+   "mean_g": 2.347285772675
+  },
+  {
+   "iso": "MRT",
+   "country": "Mauritania",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 26.234968214666665,
+   "mean_g": 0.07368501718
+  },
+  {
+   "iso": "MUS",
+   "country": "Mauritius",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 20.805638906363637,
+   "mean_g": 3.3766974949090915
+  },
+  {
+   "iso": "MWI",
+   "country": "Malawi",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 2.3340130701818183,
+   "mean_g": 1.3993037757272728
+  },
+  {
+   "iso": "MYS",
+   "country": "Malaysia",
+   "region": "East Asia and Pacific",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 28.2479823,
+   "mean_g": 3.4963431692307703
+  },
+  {
+   "iso": "NAM",
+   "country": "Namibia",
+   "region": "Sub-Saharan Africa",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 21.403799946666666,
+   "mean_g": 1.0130755187333333
+  },
+  {
+   "iso": "NER",
+   "country": "Niger",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 8.652199581,
+   "mean_g": -0.6940901874
+  },
+  {
+   "iso": "NGA",
+   "country": "Nigeria",
+   "region": "Sub-Saharan Africa",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 16.046024101666667,
+   "mean_g": 1.0764841557666665
+  },
+  {
+   "iso": "NIC",
+   "country": "Nicaragua",
+   "region": "Latin America and Caribbean",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 11.568469768333332,
+   "mean_g": 0.4320524870000001
+  },
+  {
+   "iso": "NLD",
+   "country": "Netherlands",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 26.895624828571428,
+   "mean_g": 2.235096522285714
+  },
+  {
+   "iso": "NOR",
+   "country": "Norway",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 32.47066551428571,
+   "mean_g": 2.457298554857143
+  },
+  {
+   "iso": "NPL",
+   "country": "Nepal",
+   "region": "South Asia",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 20.7115279728,
+   "mean_g": 2.31050109454
+  },
+  {
+   "iso": "NRU",
+   "country": "Nauru",
+   "region": "East Asia and Pacific",
+   "first": 2010,
+   "last": 2015,
+   "obs": 2,
+   "mean_s": 45.1511703,
+   "mean_g": 4.13987326
+  },
+  {
+   "iso": "NZL",
+   "country": "New Zealand",
+   "region": "East Asia and Pacific",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 21.134151799999998,
+   "mean_g": 1.4227240374285715
+  },
+  {
+   "iso": "OMN",
+   "country": "Oman",
+   "region": "Middle East and North Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 28.39625349333333,
+   "mean_g": 1.8899408891111116
+  },
+  {
+   "iso": "PAK",
+   "country": "Pakistan",
+   "region": "South Asia",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 14.28334556333333,
+   "mean_g": 2.3813152425
+  },
+  {
+   "iso": "PAN",
+   "country": "Panama",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 20.533330032857148,
+   "mean_g": 2.7524382647142858
+  },
+  {
+   "iso": "PER",
+   "country": "Peru",
+   "region": "Latin America and Caribbean",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 22.8396887,
+   "mean_g": 1.755786608142857
+  },
+  {
+   "iso": "PHL",
+   "country": "Philippines",
+   "region": "East Asia and Pacific",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 17.787892095714284,
+   "mean_g": 2.2903619515714286
+  },
+  {
+   "iso": "PLW",
+   "country": "Palau",
+   "region": "East Asia and Pacific",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 12.632450495,
+   "mean_g": 1.0415172629999998
+  },
+  {
+   "iso": "PNG",
+   "country": "Papua New Guinea",
+   "region": "East Asia and Pacific",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 21.423984674222226,
+   "mean_g": 0.05535973644444432
+  },
+  {
+   "iso": "POL",
+   "country": "Poland",
+   "region": "Europe and Central Asia",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 19.556145717777778,
+   "mean_g": 2.5993092833333327
+  },
+  {
+   "iso": "PRT",
+   "country": "Portugal",
+   "region": "Europe and Central Asia",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 23.281017376923074,
+   "mean_g": 3.0166325149230766
+  },
+  {
+   "iso": "PRY",
+   "country": "Paraguay",
+   "region": "Latin America and Caribbean",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 18.913403726666665,
+   "mean_g": 2.0768610839999995
+  },
+  {
+   "iso": "PSE",
+   "country": "Palestine",
+   "region": "Middle East and North Africa",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 7.586679896000001,
+   "mean_g": 1.5056228644
+  },
+  {
+   "iso": "QAT",
+   "country": "Qatar",
+   "region": "Middle East and North Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 43.48687796499999,
+   "mean_g": -1.01551529175
+  },
+  {
+   "iso": "ROU",
+   "country": "Romania",
+   "region": "Europe and Central Asia",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 23.189174825,
+   "mean_g": 2.04772230875
+  },
+  {
+   "iso": "RUS",
+   "country": "Russian Federation",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 21.160677377777777,
+   "mean_g": 0.6457455703333332
+  },
+  {
+   "iso": "RWA",
+   "country": "Rwanda",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 9.125538729175,
+   "mean_g": 2.4278795025999997
+  },
+  {
+   "iso": "SAU",
+   "country": "Saudi Arabia",
+   "region": "Middle East and North Africa",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 29.467608697222218,
+   "mean_g": 1.0997058556666666
+  },
+  {
+   "iso": "SDN",
+   "country": "Sudan",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 4.7063053232,
+   "mean_g": 0.8742350152
+  },
+  {
+   "iso": "SEN",
+   "country": "Senegal",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 8.1331616332,
+   "mean_g": 0.448726651904
+  },
+  {
+   "iso": "SGP",
+   "country": "Singapore",
+   "region": "East Asia and Pacific",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 38.27014649090909,
+   "mean_g": 4.961556550727273
+  },
+  {
+   "iso": "SLB",
+   "country": "Solomon Islands",
+   "region": "East Asia and Pacific",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 5.030078619999999,
+   "mean_g": 0.12410060311111107
+  },
+  {
+   "iso": "SLE",
+   "country": "Sierra Leone",
+   "region": "Sub-Saharan Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": -1.0541255716296296,
+   "mean_g": -0.3623495602222219
+  },
+  {
+   "iso": "SLV",
+   "country": "El Salvador",
+   "region": "Latin America and Caribbean",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 10.570149986616666,
+   "mean_g": 1.1864010363333335
+  },
+  {
+   "iso": "SRB",
+   "country": "Serbia",
+   "region": "Europe and Central Asia",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 12.889900025000001,
+   "mean_g": 3.9192056559999995
+  },
+  {
+   "iso": "SSD",
+   "country": "South Sudan",
+   "region": "Sub-Saharan Africa",
+   "first": 2010,
+   "last": 2015,
+   "obs": 2,
+   "mean_s": 17.607350249999996,
+   "mean_g": -4.862541129
+  },
+  {
+   "iso": "STP",
+   "country": "Sao Tome and Principe",
+   "region": "Sub-Saharan Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 32.84207714222222,
+   "mean_g": 0.4422844769777777
+  },
+  {
+   "iso": "SUR",
+   "country": "Suriname",
+   "region": "Latin America and Caribbean",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 18.529386778222225,
+   "mean_g": 0.636537324
+  },
+  {
+   "iso": "SVK",
+   "country": "Slovakia",
+   "region": "Europe and Central Asia",
+   "first": 1995,
+   "last": 2015,
+   "obs": 5,
+   "mean_s": 22.305040000000005,
+   "mean_g": 3.7981872304
+  },
+  {
+   "iso": "SVN",
+   "country": "Slovenia",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 24.888022355555552,
+   "mean_g": 1.5882333240000002
+  },
+  {
+   "iso": "SWE",
+   "country": "Sweden",
+   "region": "Europe and Central Asia",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 26.38519267142857,
+   "mean_g": 2.1071706499632854
+  },
+  {
+   "iso": "SWZ",
+   "country": "Eswatini",
+   "region": "Sub-Saharan Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 32.662445497777775,
+   "mean_g": 2.0409605357555556
+  },
+  {
+   "iso": "SYC",
+   "country": "Seychelles",
+   "region": "Sub-Saharan Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 21.497812037777777,
+   "mean_g": 3.24746873
+  },
+  {
+   "iso": "SYR",
+   "country": "Syria",
+   "region": "Middle East and North Africa",
+   "first": 1965,
+   "last": 2005,
+   "obs": 9,
+   "mean_s": 11.239142784444445,
+   "mean_g": 1.9410034906666664
+  },
+  {
+   "iso": "TCD",
+   "country": "Chad",
+   "region": "Sub-Saharan Africa",
+   "first": 1970,
+   "last": 2015,
+   "obs": 10,
+   "mean_s": 2.2092272667999997,
+   "mean_g": 0.39432163439999995
+  },
+  {
+   "iso": "TGO",
+   "country": "Togo",
+   "region": "Sub-Saharan Africa",
+   "first": 1965,
+   "last": 2015,
+   "obs": 11,
+   "mean_s": 8.149653166727273,
+   "mean_g": 0.5316474187272727
+  },
+  {
+   "iso": "THA",
+   "country": "Thailand",
+   "region": "East Asia and Pacific",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 24.20252007692308,
+   "mean_g": 4.075461167846154
+  },
+  {
+   "iso": "TJK",
+   "country": "Tajikistan",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 8.246670686888889,
+   "mean_g": 0.8185445566666663
+  },
+  {
+   "iso": "TKM",
+   "country": "Turkmenistan",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 37.368255624999996,
+   "mean_g": 3.0297663870000004
+  },
+  {
+   "iso": "TLS",
+   "country": "Timor-Leste",
+   "region": "East Asia and Pacific",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 45.44894505,
+   "mean_g": 2.390047013
+  },
+  {
+   "iso": "TON",
+   "country": "Tonga",
+   "region": "East Asia and Pacific",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 17.88887418,
+   "mean_g": 2.670465420088889
+  },
+  {
+   "iso": "TTO",
+   "country": "Trinidad and Tobago",
+   "region": "Latin America and Caribbean",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 30.971249733333334,
+   "mean_g": 2.307241768653333
+  },
+  {
+   "iso": "TUN",
+   "country": "Tunisia",
+   "region": "Middle East and North Africa",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 20.53850755,
+   "mean_g": 2.0639228905
+  },
+  {
+   "iso": "TUR",
+   "country": "Turkey",
+   "region": "Europe and Central Asia",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 24.472033149999998,
+   "mean_g": 2.734878887583333
+  },
+  {
+   "iso": "TUV",
+   "country": "Tuvalu",
+   "region": "East Asia and Pacific",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 11.4661259225,
+   "mean_g": 1.9702871800000001
+  },
+  {
+   "iso": "TWN",
+   "country": "Taiwan",
+   "region": "Not classified",
+   "first": 1985,
+   "last": 2015,
+   "obs": 7,
+   "mean_s": 32.19740022857143,
+   "mean_g": 4.548130025714285
+  },
+  {
+   "iso": "TZA",
+   "country": "Tanzania",
+   "region": "Sub-Saharan Africa",
+   "first": 1960,
+   "last": 2015,
+   "obs": 12,
+   "mean_s": 23.37197026666667,
+   "mean_g": 1.3307474843333333
+  },
+  {
+   "iso": "UGA",
+   "country": "Uganda",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 13.2367667775,
+   "mean_g": 2.1125483535
+  },
+  {
+   "iso": "UKR",
+   "country": "Ukraine",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 22.478722364444447,
+   "mean_g": -0.7255810813333332
+  },
+  {
+   "iso": "URY",
+   "country": "Uruguay",
+   "region": "Latin America and Caribbean",
+   "first": 1955,
+   "last": 2015,
+   "obs": 13,
+   "mean_s": 15.458139775384616,
+   "mean_g": 1.2806349613923078
+  },
+  {
+   "iso": "USA",
+   "country": "United States",
+   "region": "North America",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 20.982751642857142,
+   "mean_g": 2.0569746809999994
+  },
+  {
+   "iso": "UZB",
+   "country": "Uzbekistan",
+   "region": "Europe and Central Asia",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 24.05394476111111,
+   "mean_g": 2.3478698739999997
+  },
+  {
+   "iso": "VCT",
+   "country": "St-Vincent",
+   "region": "Latin America and Caribbean",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 11.7874207825,
+   "mean_g": 2.6633524765000005
+  },
+  {
+   "iso": "VNM",
+   "country": "Vietnam",
+   "region": "East Asia and Pacific",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 24.872174350000005,
+   "mean_g": 4.751133922999999
+  },
+  {
+   "iso": "VUT",
+   "country": "Vanuatu",
+   "region": "East Asia and Pacific",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 24.616022915000002,
+   "mean_g": -0.0026702972499999342
+  },
+  {
+   "iso": "WSM",
+   "country": "Samoa",
+   "region": "East Asia and Pacific",
+   "first": 1975,
+   "last": 2015,
+   "obs": 9,
+   "mean_s": 46.52816977777777,
+   "mean_g": 1.4672554919777778
+  },
+  {
+   "iso": "XKX",
+   "country": "Kosovo",
+   "region": "Europe and Central Asia",
+   "first": 2000,
+   "last": 2015,
+   "obs": 4,
+   "mean_s": 22.81977335,
+   "mean_g": 3.251183024
+  },
+  {
+   "iso": "YEM",
+   "country": "Yemen",
+   "region": "Middle East and North Africa",
+   "first": 1990,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 13.97200012,
+   "mean_g": -0.37373567500000027
+  },
+  {
+   "iso": "ZAF",
+   "country": "South Africa",
+   "region": "Sub-Saharan Africa",
+   "first": 1950,
+   "last": 2015,
+   "obs": 14,
+   "mean_s": 21.292350528571422,
+   "mean_g": 0.7953793611428571
+  },
+  {
+   "iso": "ZMB",
+   "country": "Zambia",
+   "region": "Sub-Saharan Africa",
+   "first": 1980,
+   "last": 2015,
+   "obs": 8,
+   "mean_s": 34.586459825,
+   "mean_g": 0.1730155756700002
+  },
+  {
+   "iso": "ZWE",
+   "country": "Zimbabwe",
+   "region": "Sub-Saharan Africa",
+   "first": 1975,
+   "last": 2015,
+   "obs": 6,
+   "mean_s": 10.945705788888889,
+   "mean_g": 0.992595349
+  }
+ ]
+}

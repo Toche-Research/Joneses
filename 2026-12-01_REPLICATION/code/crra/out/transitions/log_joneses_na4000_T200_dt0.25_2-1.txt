@@ -1,0 +1,14 @@
+joneses_na4000_T200_dt0.25_2-1: 800 time steps
+γ=2 θ=1.0: steady states s(2%)=0.198285 s(3%)=0.209178 (28 s)
+    it   1: max relative gap 1.56e-02 (K at t = 8.00, C at t = 0.00)
+    it   2: max relative gap 5.17e-05 (K at t = 108.00, C at t = 0.00)
+    it   3: max relative gap 1.13e-07 (K at t = 41.50, C at t = 0.00)
+    final gap 1.46e-10 after 3 iterations (0 step halvings)
+  lp         3 it, 137 s (Jacobian 77 s): s - s0 (pp), years 0..10: -0.065 0.164 0.203 0.210 0.205 0.192 0.181 0.171 0.152 0.127 0.108
+    it   1: max relative gap 6.06e-02 (K at t = 35.00, C at t = 0.00)
+    it   2: max relative gap 3.52e-03 (K at t = 51.75, C at t = 0.00)
+    it   3: max relative gap 6.16e-05 (K at t = 46.25, C at t = 53.00)
+    it   4: max relative gap 9.07e-07 (K at t = 41.25, C at t = 47.75)
+    it   5: max relative gap 1.26e-08 (K at t = 40.75, C at t = 0.00)
+    final gap 1.67e-10 after 5 iterations (0 step halvings)
+  permanent  5 it, 150 s (Jacobian 71 s): s - s0 (pp), years 0..10: -1.406 -1.089 -0.812 -0.570 -0.358 -0.172 -0.010 0.132 0.255 0.363 0.457

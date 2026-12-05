@@ -1,0 +1,9 @@
+<!-- Describes what belongs in this directory. -->
+
+# code/crra/out/linear
+
+Generated output from the CRRA block. **This directory is generated** and is reproducible by rerunning the
+code; nothing in it should be edited by hand, and it is safe to delete and rebuild.
+
+It is kept in the repository so that the evidence behind a claim can be inspected without rerunning
+a long computation.

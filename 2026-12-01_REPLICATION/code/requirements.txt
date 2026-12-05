@@ -1,0 +1,10 @@
+# The environment of the clean run of 23 November 2026 (Python 3.13.18); the shipped outputs were produced with Python 3.13.17 and the same packages.
+# Install with:  pip install -r requirements.txt
+# The Julia half is pinned separately, in Project.toml in this directory.
+# It depends on DynamicDistributions v0.1.0 (uuid 89a7d78b-1dbd-4de9-b84b-c27a86a11154), a separate
+# package by the same author, not on the Julia General registry: a copy of it travels with this
+# repository under vendor/DynamicDistributions/, so nothing has to be obtained separately.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2

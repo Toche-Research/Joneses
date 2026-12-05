@@ -1,0 +1,2 @@
+moll: slope zero under absolute consumption at γ = 2.104 (slope 0.00008)
+joneses: slope zero under absolute consumption at γ = 2.022 (slope -0.00007)

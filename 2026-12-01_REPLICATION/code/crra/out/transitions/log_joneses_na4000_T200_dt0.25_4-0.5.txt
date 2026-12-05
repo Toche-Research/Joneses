@@ -1,0 +1,22 @@
+joneses_na4000_T200_dt0.25_4-0.5: 800 time steps
+γ=4 θ=0.5: steady states s(2%)=0.164940 s(3%)=0.162101 (17 s)
+    it   1: max relative gap 1.61e-02 (K at t = 8.00, C at t = 0.00)
+    it   2: max relative gap 4.46e-05 (K at t = 80.25, C at t = 0.00)
+    it   3: max relative gap 1.13e-07 (K at t = 45.25, C at t = 0.00)
+    final gap 2.17e-10 after 3 iterations (0 step halvings)
+  lp         3 it, 101 s (Jacobian 52 s): s - s0 (pp), years 0..10: -0.248 -0.004 0.054 0.079 0.093 0.097 0.101 0.104 0.099 0.084 0.072
+    it   1: max relative gap 8.70e-02 (K at t = 32.50, C at t = 0.00)
+    it   2: max relative gap 3.11e-03 (K at t = 41.00, C at t = 0.00)
+    it   3: max relative gap 1.76e-04 (K at t = 37.50, C at t = 36.25)
+    it   4: max relative gap 2.34e-05 (K at t = 37.75, C at t = 1.25)
+    it   5: max relative gap 1.84e-05 (K at t = 37.50, C at t = 1.25)
+    it   6: max relative gap 1.76e-05 (K at t = 36.75, C at t = 3.00)
+    it   7: max relative gap 1.32e-05 (K at t = 38.00, C at t = 2.50)
+    it   8: max relative gap 1.51e-05 (K at t = 37.75, C at t = 2.50)
+    it   9: max relative gap 1.49e-05 (K at t = 37.25, C at t = 1.00)
+    it  10: max relative gap 1.04e-05 (K at t = 37.25, C at t = 2.00)
+    it  11: max relative gap 1.99e-05 (K at t = 37.25, C at t = 0.00)
+    it  12: max relative gap 1.88e-05 (K at t = 1.75, C at t = 0.00)
+    it  13: max relative gap 1.25e-05 (K at t = 2.25, C at t = 2.25)
+    final gap 1.25e-05 after 13 iterations (22 step halvings)
+  permanent 13 it, 441 s (Jacobian 50 s): s - s0 (pp), years 0..10: -2.466 -2.265 -2.082 -1.915 -1.762 -1.624 -1.498 -1.384 -1.280 -1.185 -1.100

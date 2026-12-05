@@ -1,0 +1,6 @@
+γ=2 θ=0 dt=0.0625 T=100: done in 396 s (Jacobian 382 s)
+γ=2 θ=0.5 dt=0.0625 T=100: done in 377 s (Jacobian 372 s)
+γ=2 θ=1 dt=0.0625 T=100: done in 259 s (Jacobian 256 s)
+γ=4 θ=0 dt=0.0625 T=100: done in 260 s (Jacobian 258 s)
+γ=4 θ=0.5 dt=0.0625 T=100: done in 204 s (Jacobian 201 s)
+γ=4 θ=1 dt=0.0625 T=100: done in 211 s (Jacobian 207 s)

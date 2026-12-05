@@ -1,0 +1,4 @@
+γ=2 θ=1 size 1: max |nonlinear - linear| per point of news, years 0..10 = 0.0014 (year 0: 0.208 vs 0.208; gap 4.7e-10; 269 s)
+γ=2 θ=1 size 3: max |nonlinear - linear| per point of news, years 0..10 = 0.0038 (year 0: 0.205 vs 0.208; gap 2.6e-11; 389 s)
+γ=4 θ=1 size 1: max |nonlinear - linear| per point of news, years 0..10 = 0.0020 (year 0: 0.192 vs 0.190; gap 3.6e-11; 235 s)
+γ=4 θ=1 size 3: max |nonlinear - linear| per point of news, years 0..10 = 0.0034 (year 0: 0.188 vs 0.190; gap 4.4e-12; 358 s)

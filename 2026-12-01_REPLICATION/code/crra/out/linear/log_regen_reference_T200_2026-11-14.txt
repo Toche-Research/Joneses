@@ -1,0 +1,26 @@
+  check ν=Inf: max |reference − baseline| = 0.00e+00 (K), 0.00e+00 (C)
+  γ=2 θ=1 ν=Inf: year-0 saving response to an impulse at t=0: 0.2080 pp (15 s)
+  γ=2 θ=1 ν=0.05: year-0 saving response to an impulse at t=0: 0.1746 pp (7 s)
+  γ=2 θ=1 ν=0.035: year-0 saving response to an impulse at t=0: 0.1619 pp (7 s)
+  γ=2 θ=1 ν=0.025: year-0 saving response to an impulse at t=0: 0.1520 pp (7 s)
+  γ=2 θ=1 ν=0.015: year-0 saving response to an impulse at t=0: 0.1409 pp (7 s)
+  γ=2 θ=1 ν=0.01: year-0 saving response to an impulse at t=0: 0.1348 pp (7 s)
+  γ=2 θ=1 ν=0.005: year-0 saving response to an impulse at t=0: 0.1282 pp (7 s)
+  γ=2 θ=1 ν=0.002: year-0 saving response to an impulse at t=0: 0.1240 pp (7 s)
+  γ=2 θ=1 ν=0.001: year-0 saving response to an impulse at t=0: 0.1226 pp (7 s)
+γ=2 θ=1 dt=0.0625 T=200: done in 325 s (Jacobian 253 s)
+  check ν=Inf: max |reference − baseline| = 0.00e+00 (K), 0.00e+00 (C)
+  γ=4 θ=1 ν=Inf: year-0 saving response to an impulse at t=0: 0.1897 pp (12 s)
+  γ=4 θ=1 ν=0.05: year-0 saving response to an impulse at t=0: 0.1583 pp (7 s)
+  γ=4 θ=1 ν=0.035: year-0 saving response to an impulse at t=0: 0.1372 pp (7 s)
+  γ=4 θ=1 ν=0.025: year-0 saving response to an impulse at t=0: 0.1206 pp (7 s)
+  γ=4 θ=1 ν=0.015: year-0 saving response to an impulse at t=0: 0.1013 pp (7 s)
+  γ=4 θ=1 ν=0.01: year-0 saving response to an impulse at t=0: 0.0904 pp (7 s)
+  γ=4 θ=1 ν=0.005: year-0 saving response to an impulse at t=0: 0.0786 pp (7 s)
+  γ=4 θ=1 ν=0.002: year-0 saving response to an impulse at t=0: 0.0709 pp (7 s)
+  γ=4 θ=1 ν=0.001: year-0 saving response to an impulse at t=0: 0.0683 pp (7 s)
+γ=4 θ=1 dt=0.0625 T=200: done in 316 s (Jacobian 248 s)
+
+real	10m44.356s
+user	10m38.907s
+sys	0m20.773s

@@ -1,0 +1,59 @@
+TwoStd: lam = 0.2, sigma = 0.290, q = 0.0266; growth distance 3.6 (baseline 48.8); saving D 23 (baseline 37); b_s(0) 0.129, b_s(10) 0.120; five-year slope 0.175
+TwoHalf: lam = 0.2, sigma = 0.237, q = 0.0261; growth distance 3.7 (baseline 43.7); saving D 32 (baseline 23); b_s(0) 0.178, b_s(10) 0.110; five-year slope 0.428
+TwoHalfOff: lam = 0.2, sigma = 0.245, q = 0.0274; growth distance 3.5 (baseline 52.0); saving D 11 (baseline 39); b_s(0) 0.130, b_s(10) 0.094
+TwoRel: lam = 0.3, sigma = 0.277, q = 0.0318; growth distance 3.2 (baseline 36.9); saving D 123 (baseline 80); b_s(0) 0.250, b_s(10) 0.091; five-year slope 0.724
+TwoRelOff: lam = 0.3, sigma = 0.296, q = 0.0402; growth distance 2.9 (baseline 55.6); saving D 18 (baseline 45); b_s(0) 0.134, b_s(10) 0.066
+TwoRelNu3: lam = 0.3, sigma = 0.265, q = 0.0347; growth distance 3.1 (baseline 35.7); saving D 136 (baseline 139); b_s(0) 0.319, b_s(10) 0.086; five-year slope 0.724
+TwoRelNu1: lam = 0.3, sigma = 0.249, q = 0.0346; growth distance 3.1 (baseline 30.7); saving D 227 (baseline 245); b_s(0) 0.350, b_s(10) 0.077; five-year slope 0.724
+TwoRelNu0.5: lam = 0.3, sigma = 0.237, q = 0.0325; growth distance 3.1 (baseline 28.4); saving D 306 (baseline 294); b_s(0) 0.345, b_s(10) 0.081; five-year slope 0.724
+TwoRelNu0.3: lam = 0.3, sigma = 0.234, q = 0.0305; growth distance 3.2 (baseline 27.5); saving D 342 (baseline 288); b_s(0) 0.328, b_s(10) 0.100; five-year slope 0.724
+TwoRelNu0.2: lam = 0.3, sigma = 0.237, q = 0.0290; growth distance 3.3 (baseline 27.3); saving D 348 (baseline 259); b_s(0) 0.308, b_s(10) 0.123; five-year slope 0.724
+TwoRelNu0.15: lam = 0.5, sigma = 0.446, q = 0.0375; growth distance 3.3 (baseline 27.7); saving D 359 (baseline 228); b_s(0) 0.277, b_s(10) 0.129; five-year slope 0.724
+TwoRelNu0.1: lam = 0.5, sigma = 0.477, q = 0.0377; growth distance 3.3 (baseline 29.0); saving D 334 (baseline 177); b_s(0) 0.252, b_s(10) 0.146; five-year slope 0.724
+TwoRelNu0.07: lam = 0.3, sigma = 0.283, q = 0.0282; growth distance 3.5 (baseline 30.8); saving D 285 (baseline 131); b_s(0) 0.245, b_s(10) 0.165; five-year slope 0.724
+TwoRelNu0.05: lam = 0.3, sigma = 0.306, q = 0.0288; growth distance 3.3 (baseline 33.1); saving D 259 (baseline 93); b_s(0) 0.226, b_s(10) 0.171; five-year slope 0.724
+TwoRelNu0.035: lam = 0.3, sigma = 0.330, q = 0.0297; growth distance 3.3 (baseline 35.8); saving D 235 (baseline 61); b_s(0) 0.208, b_s(10) 0.173; five-year slope 0.724
+TwoRelNu0.025: lam = 0.3, sigma = 0.351, q = 0.0305; growth distance 3.3 (baseline 38.4); saving D 216 (baseline 41); b_s(0) 0.194, b_s(10) 0.174; five-year slope 0.724
+TwoRelNu0.015: lam = 0.3, sigma = 0.377, q = 0.0315; growth distance 3.6 (baseline 42.0); saving D 194 (baseline 23); b_s(0) 0.177, b_s(10) 0.174; five-year slope 0.724
+TwoRelNu0.01: lam = 0.2, sigma = 0.261, q = 0.0257; growth distance 3.8 (baseline 44.2); saving D 158 (baseline 16); b_s(0) 0.180, b_s(10) 0.180; five-year slope 0.724
+TwoRelNu0.005: lam = 0.2, sigma = 0.274, q = 0.0262; growth distance 3.7 (baseline 46.8); saving D 146 (baseline 11); b_s(0) 0.170, b_s(10) 0.179; five-year slope 0.292
+TwoRelNu0.002: lam = 0.2, sigma = 0.282, q = 0.0265; growth distance 3.6 (baseline 48.5); saving D 138 (baseline 9); b_s(0) 0.164, b_s(10) 0.178; five-year slope 0.292
+TwoRelNu0.001: lam = 0.2, sigma = 0.285, q = 0.0266; growth distance 3.6 (baseline 49.1); saving D 135 (baseline 8); b_s(0) 0.162, b_s(10) 0.178; five-year slope 0.243
+FourStd: lam = 0.2, sigma = 0.427, q = 0.0274; growth distance 3.6 (baseline 62.3); saving D 89 (baseline 147); b_s(0) 0.029, b_s(10) 0.142; five-year slope -0.433
+FourHalf: lam = 0.2, sigma = 0.334, q = 0.0272; growth distance 3.6 (baseline 54.6); saving D 36 (baseline 55); b_s(0) 0.099, b_s(10) 0.133; five-year slope -0.010
+FourHalfOff: lam = 0.15, sigma = 0.316, q = 0.0274; growth distance 3.6 (baseline 72.6); saving D 115 (baseline 186); b_s(0) 0.042, b_s(10) 0.088
+FourRel: lam = 0.3, sigma = 0.302, q = 0.0312; growth distance 3.3 (baseline 39.4); saving D 152 (baseline 87); b_s(0) 0.249, b_s(10) 0.097; five-year slope 0.712
+FourRelOff: lam = 0.5, sigma = 0.743, q = 0.0420; growth distance 5.0 (baseline 85.9); saving D 267 (baseline 265); b_s(0) 0.056, b_s(10) 0.017
+FourRelNu3: lam = 0.3, sigma = 0.260, q = 0.0364; growth distance 3.1 (baseline 33.4); saving D 237 (baseline 288); b_s(0) 0.390, b_s(10) 0.081; five-year slope 0.712
+FourRelNu1: lam = 0.3, sigma = 0.225, q = 0.0340; growth distance 3.2 (baseline 25.9); saving D 523 (baseline 563); b_s(0) 0.424, b_s(10) 0.069; five-year slope 0.712
+FourRelNu0.5: lam = 0.3, sigma = 0.204, q = 0.0301; growth distance 3.2 (baseline 20.7); saving D 708 (baseline 671); b_s(0) 0.413, b_s(10) 0.108; five-year slope 0.712
+FourRelNu0.3: lam = 0.5, sigma = 0.358, q = 0.0348; growth distance 3.0 (baseline 18.5); saving D 794 (baseline 680); b_s(0) 0.371, b_s(10) 0.153; five-year slope 0.712
+FourRelNu0.2: lam = 0.5, sigma = 0.370, q = 0.0333; growth distance 3.3 (baseline 18.6); saving D 789 (baseline 627); b_s(0) 0.339, b_s(10) 0.191; five-year slope 0.712
+FourRelNu0.15: lam = 0.5, sigma = 0.394, q = 0.0332; growth distance 3.5 (baseline 19.7); saving D 753 (baseline 555); b_s(0) 0.312, b_s(10) 0.212; five-year slope 0.712
+FourRelNu0.1: lam = 0.5, sigma = 0.451, q = 0.0344; growth distance 3.3 (baseline 22.7); saving D 678 (baseline 420); b_s(0) 0.270, b_s(10) 0.231; five-year slope 0.712
+FourRelNu0.07: lam = 0.5, sigma = 0.517, q = 0.0368; growth distance 3.1 (baseline 26.9); saving D 607 (baseline 293); b_s(0) 0.232, b_s(10) 0.241; five-year slope 0.712
+FourRelNu0.05: lam = 0.5, sigma = 0.585, q = 0.0396; growth distance 3.6 (baseline 32.3); saving D 548 (baseline 188); b_s(0) 0.198, b_s(10) 0.245; five-year slope 0.712
+FourRelNu0.035: lam = 0.3, sigma = 0.375, q = 0.0301; growth distance 3.3 (baseline 39.3); saving D 518 (baseline 107); b_s(0) 0.188, b_s(10) 0.269; five-year slope 0.712
+FourRelNu0.025: lam = 0.3, sigma = 0.416, q = 0.0319; growth distance 3.6 (baseline 46.0); saving D 502 (baseline 60); b_s(0) 0.163, b_s(10) 0.276; five-year slope 0.712
+FourRelNu0.015: lam = 0.2, sigma = 0.317, q = 0.0267; growth distance 3.7 (baseline 54.7); saving D 460 (baseline 23); b_s(0) 0.148, b_s(10) 0.293; five-year slope 0.712
+FourRelNu0.01: lam = 0.2, sigma = 0.340, q = 0.0276; growth distance 3.6 (baseline 59.8); saving D 455 (baseline 12); b_s(0) 0.131, b_s(10) 0.299; five-year slope 0.712
+FourRelNu0.005: lam = 0.2, sigma = 0.369, q = 0.0285; growth distance 3.7 (baseline 65.5); saving D 447 (baseline 7); b_s(0) 0.110, b_s(10) 0.303; five-year slope -0.273
+FourRelNu0.002: lam = 0.2, sigma = 0.388, q = 0.0291; growth distance 3.9 (baseline 69.2); saving D 438 (baseline 8); b_s(0) 0.096, b_s(10) 0.305; five-year slope -0.273
+FourRelNu0.001: lam = 0.2, sigma = 0.395, q = 0.0293; growth distance 4.0 (baseline 70.5); saving D 435 (baseline 9); b_s(0) 0.091, b_s(10) 0.305; five-year slope -0.404
+Traceback (most recent call last):
+  File "code/crra/make_trend_lp.py", line 352, in <module>
+    b5 = f'{y.slope5_baseline.iloc[0]:.2f}'
+            ~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexing.py", line 1207, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexing.py", line 1773, in _getitem_axis
+    self._validate_integer(key, axis)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexing.py", line 1706, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
+
+real	27m34.645s
+user	16m33.686s
+sys	0m5.264s

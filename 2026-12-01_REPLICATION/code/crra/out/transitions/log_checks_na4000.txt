@@ -1,0 +1,18 @@
+Ramsey check γ=4 θ=1.0 weight         dt=0.250: max|s - s_ref| on [0,50] = 2.74e-04, max rel. K gap 1.02e-03, C gap 3.43e-04 (impact: ref 0.17748, solver 0.17759; s0 0.19444, sT 0.20513; stable root -0.1408)
+Ramsey check γ=4 θ=1.0 discount       dt=0.250: max|s - s_ref| on [0,50] = 1.69e-03, max rel. K gap 4.88e-03, C gap 2.06e-03 (impact: ref 0.17748, solver 0.17917; s0 0.19444, sT 0.20513; stable root -0.1408)
+Ramsey check γ=4 θ=1.0 no_keeping_up  dt=0.250: max|s - s_ref| on [0,50] = 3.33e-02, max rel. K gap 9.43e-02, C gap 4.05e-02 (impact: ref 0.17748, solver 0.21082; s0 0.19444, sT 0.20513; stable root -0.1408)
+Ramsey check γ=4 θ=1.0 weight         dt=0.125: max|s - s_ref| on [0,50] = 1.74e-04, max rel. K gap 1.54e-03, C gap 2.16e-04 (impact: ref 0.17748, solver 0.17760; s0 0.19444, sT 0.20513; stable root -0.1408)
+Ramsey check γ=4 θ=0.0 weight         dt=0.250: max|s - s_ref| on [0,50] = 2.48e-03, max rel. K gap 1.34e-02, C gap 2.82e-03 (impact: ref 0.10259, solver 0.10359; s0 0.12963, sT 0.12121; stable root -0.0918)
+Ramsey check γ=4 θ=0.0 weight         dt=0.125: max|s - s_ref| on [0,50] = 2.24e-03, max rel. K gap 1.23e-02, C gap 2.55e-03 (impact: ref 0.10259, solver 0.10325; s0 0.12963, sT 0.12121; stable root -0.0918)
+Ramsey check γ=2 θ=0.5 weight         dt=0.250: max|s - s_ref| on [0,50] = 7.27e-04, max rel. K gap 3.57e-03, C gap 8.62e-04 (impact: ref 0.15710, solver 0.15783; s0 0.17949, sT 0.18391; stable root -0.1222)
+Ramsey check γ=2 θ=0.5 weight         dt=0.125: max|s - s_ref| on [0,50] = 4.50e-04, max rel. K gap 3.70e-03, C gap 5.44e-04 (impact: ref 0.15710, solver 0.15755; s0 0.17949, sT 0.18391; stable root -0.1222)
+Ramsey check γ=2 θ=1.0 weight         dt=0.250: max|s - s_ref| on [0,50] = 4.35e-04, max rel. K gap 1.40e-03, C gap 5.28e-04 (impact: ref 0.17748, solver 0.17791; s0 0.19444, sT 0.20513; stable root -0.1408)
+Ramsey check γ=2 θ=1.0 discount       dt=0.250: max|s - s_ref| on [0,50] = 1.48e-03, max rel. K gap 4.30e-03, C gap 1.79e-03 (impact: ref 0.17748, solver 0.17895; s0 0.19444, sT 0.20513; stable root -0.1408)
+Ramsey check γ=2 θ=1.0 no_keeping_up  dt=0.250: max|s - s_ref| on [0,50] = 2.27e-02, max rel. K gap 6.40e-02, C gap 2.76e-02 (impact: ref 0.17748, solver 0.20019; s0 0.19444, sT 0.20513; stable root -0.1408)
+Ramsey check γ=2 θ=1.0 weight         dt=0.125: max|s - s_ref| on [0,50] = 2.88e-04, max rel. K gap 1.99e-03, C gap 3.50e-04 (impact: ref 0.17748, solver 0.17776; s0 0.19444, sT 0.20513; stable root -0.1408)
+forms γ=4 θ=1.0: annual s - s0 (pp) weight: -0.150 0.163 0.214 0.223 0.220 0.207 0.193 0.183 0.165 0.139 0.117
+                discount: 0.119 0.188 0.201 0.201 0.193 0.182 0.172 0.157 0.136 0.115 0.101
+           no keeping up: 0.112 0.061 0.049 0.042 0.037 0.034 0.031 0.028 0.025 0.025 0.024
+forms γ=2 θ=1.0: annual s - s0 (pp) weight: -0.080 0.168 0.209 0.216 0.212 0.198 0.187 0.176 0.157 0.131 0.111
+                discount: 0.038 0.178 0.203 0.207 0.201 0.188 0.179 0.166 0.146 0.121 0.105
+           no keeping up: 0.072 0.111 0.117 0.117 0.113 0.107 0.102 0.097 0.089 0.079 0.072

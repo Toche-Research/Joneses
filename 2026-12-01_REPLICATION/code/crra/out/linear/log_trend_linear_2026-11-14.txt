@@ -1,0 +1,13 @@
+  γ=2 θ=0 ν=Inf ku  : year-0 saving response per point of growth, λ = 0.03/0.05/0.07/0.1/0.15/0.2/0.3/0.5/1.0/2.0: -1.975 -1.768 -1.597 -1.388 -1.130 -0.943 -0.692 -0.423 -0.170 -0.041
+  check ν=Inf: max |reference − baseline| = 0.00e+00 (K), 0.00e+00 (C)
+γ=2 θ=0 dt=0.0625 T=200: done in 262 s (Jacobian 251 s). Compare the λ = 0.03 column with the year-0 change of Table S19, panel B (permanent rise of one point, nonlinear).
+  γ=2 θ=0.5 ν=Inf ku  : year-0 saving response per point of growth, λ = 0.03/0.05/0.07/0.1/0.15/0.2/0.3/0.5/1.0/2.0: -1.690 -1.513 -1.366 -1.187 -0.964 -0.803 -0.585 -0.351 -0.131 -0.022
+  check ν=Inf: max |reference − baseline| = 0.00e+00 (K), 0.00e+00 (C)
+  γ=2 θ=0.5 ν=Inf noku: year-0 saving response per point of growth, λ = 0.03/0.05/0.07/0.1/0.15/0.2/0.3/0.5/1.0/2.0: -1.086 -0.962 -0.860 -0.739 -0.591 -0.485 -0.346 -0.200 -0.068 -0.005
+γ=2 θ=0.5 dt=0.0625 T=200: done in 269 s (Jacobian 251 s). Compare the λ = 0.03 column with the year-0 change of Table S19, panel B (permanent rise of one point, nonlinear).
+code/crra/out/linear/run_trend_queue_2026-11-14.sh: line 10:  6499 Killed                  julia --project=. crra/crra_transition_trend_linear.jl 0.0625 200 all default
+
+real	13m5.751s
+user	12m52.721s
+sys	0m15.913s
+QUEUE DONE

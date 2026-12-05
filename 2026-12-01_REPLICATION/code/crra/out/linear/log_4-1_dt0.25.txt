@@ -1,0 +1,2 @@
+  check γ=4 θ=1: max |linear - nonlinear| annual saving, years 0..10 = 0.0010 pp (nonlinear year 0 -0.150, linear -0.150)
+γ=4 θ=1 dt=0.25 T=200: done in 94 s (Jacobian 90 s)

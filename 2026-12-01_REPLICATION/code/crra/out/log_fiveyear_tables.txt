@@ -1,0 +1,32 @@
+data: five-year slope 0.5206 (0.1058), n = 1824, 191 countries [stored 0.5206]; ten-year slope, all rows 0.7219 (0.1545), n = 904, 189 countries
+    economy  gamma  theta     nu       q     R   lp_b0  lp_check  slope5     sd5   mcse5  slope10    sd10  mcse10
+0    TwoStd    2.0    0.0    inf  0.0190  1000  0.1640       0.0  0.4357  0.0134  0.0004   0.6233  0.0205  0.0006
+1   TwoHalf    2.0    0.5    inf  0.0183  1000  0.2106       0.0  0.5607  0.0161  0.0005   0.7888  0.0239  0.0008
+2    TwoRel    2.0    1.0    inf  0.0180  1000  0.2896       0.0  0.7653  0.0195  0.0006   1.0470  0.0280  0.0009
+3    TwoGen    2.0    1.0  0.005  0.0121  1000  0.1960       0.0  0.5173  0.0203  0.0006   0.7659  0.0329  0.0010
+4   TwoSlow    2.0    1.0  0.001  0.0122  1000  0.1880       0.0  0.4932  0.0194  0.0006   0.7306  0.0315  0.0010
+5   FourStd    4.0    0.0    inf  0.0183  1000  0.0852       0.0  0.2226  0.0081  0.0003   0.3314  0.0134  0.0004
+6  FourHalf    4.0    0.5    inf  0.0144  1000  0.1359       0.0  0.3603  0.0121  0.0004   0.5269  0.0190  0.0006
+7   FourRel    4.0    1.0    inf  0.0123  1000  0.2865       0.0  0.7545  0.0202  0.0006   1.0435  0.0291  0.0009
+8   FourGen    4.0    1.0  0.005  0.0110  1000  0.1387       0.0  0.3196  0.0239  0.0008   0.5151  0.0439  0.0014
+9  FourSlow    4.0    1.0  0.001  0.0109  1000  0.1245       0.0  0.2766  0.0220  0.0007   0.4490  0.0410  0.0013
+                                                    check   economy         value
+0                    data_five_year_slope_vs_results_json      data  0.000000e+00
+1                annual_projection_vs_stored_max_abs_diff    TwoStd  1.942890e-16
+2                annual_projection_vs_stored_max_abs_diff   TwoHalf  2.775558e-16
+3                annual_projection_vs_stored_max_abs_diff    TwoRel  1.665335e-16
+4                annual_projection_vs_stored_max_abs_diff    TwoGen  1.387779e-16
+5    slope5_responses_150_years_minus_60_years_same_draws    TwoGen -3.298073e-04
+6   slope10_responses_150_years_minus_60_years_same_draws    TwoGen -6.943732e-04
+7                annual_projection_vs_stored_max_abs_diff   TwoSlow  1.665335e-16
+8    slope5_responses_150_years_minus_60_years_same_draws   TwoSlow -6.191577e-04
+9   slope10_responses_150_years_minus_60_years_same_draws   TwoSlow -1.228292e-03
+10               annual_projection_vs_stored_max_abs_diff   FourStd  1.110223e-16
+11               annual_projection_vs_stored_max_abs_diff  FourHalf  1.110223e-16
+12               annual_projection_vs_stored_max_abs_diff   FourRel  1.110223e-16
+13               annual_projection_vs_stored_max_abs_diff   FourGen  2.220446e-16
+14   slope5_responses_150_years_minus_60_years_same_draws   FourGen -1.760051e-03
+15  slope10_responses_150_years_minus_60_years_same_draws   FourGen -3.746283e-03
+16               annual_projection_vs_stored_max_abs_diff  FourSlow  1.665335e-16
+17   slope5_responses_150_years_minus_60_years_same_draws  FourSlow -3.379335e-03
+18  slope10_responses_150_years_minus_60_years_same_draws  FourSlow -6.713159e-03

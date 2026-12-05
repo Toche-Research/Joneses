@@ -1,0 +1,11 @@
+joneses γ=2.0: slope 0.020 > 0 at θ = 0, no boundary in [0, 1]
+joneses γ=2.5: θ* = 0.3135 (slope -0.0001, 6 solves; riskless 0.3333)
+joneses γ=3.0: θ* = 0.4807 (slope -0.0000, 6 solves; riskless 0.5000)
+joneses γ=4.0: θ* = 0.6470 (slope -0.0010, 6 solves; riskless 0.6667)
+joneses γ=5.0: θ* = 0.7292 (slope -0.0014, 6 solves; riskless 0.7500)
+joneses γ=6.0: θ* = 0.7782 (slope -0.0020, 6 solves; riskless 0.8000)
+joneses γ=7.0: θ* = 0.8109 (slope -0.0002, 7 solves; riskless 0.8333)
+joneses γ=8.0: θ* = 0.8338 (slope -0.0001, 7 solves; riskless 0.8571)
+joneses γ=9.0: θ* = 0.8509 (slope -0.0000, 7 solves; riskless 0.8750)
+joneses γ=10.0: θ* = 0.8640 (slope -0.0002, 7 solves; riskless 0.8889)
+wrote /home/claude/ddlite/crra/out/data/crra_boundary_joneses.csv
