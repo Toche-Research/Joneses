@@ -1,0 +1,11 @@
+moll γ=2.0: slope 0.088 > 0 at θ = 0, no boundary in [0, 1]
+moll γ=2.5: θ* = 0.2462 (slope -0.0003, 6 solves; riskless 0.3333)
+moll γ=3.0: θ* = 0.4167 (slope 0.0001, 6 solves; riskless 0.5000)
+moll γ=4.0: θ* = 0.5844 (slope -0.0007, 6 solves; riskless 0.6667)
+moll γ=5.0: θ* = 0.6664 (slope -0.0013, 6 solves; riskless 0.7500)
+moll γ=6.0: θ* = 0.7152 (slope 0.0001, 7 solves; riskless 0.8000)
+moll γ=7.0: θ* = 0.7471 (slope -0.0002, 7 solves; riskless 0.8333)
+moll γ=8.0: θ* = 0.7699 (slope -0.0002, 7 solves; riskless 0.8571)
+moll γ=9.0: θ* = 0.7872 (slope -0.0001, 7 solves; riskless 0.8750)
+moll γ=10.0: θ* = 0.8009 (slope -0.0001, 7 solves; riskless 0.8889)
+wrote <code>/crra/out/data/crra_boundary_moll.csv
