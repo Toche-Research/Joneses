@@ -261,7 +261,7 @@
 | `code/empirics/robustness.py` | 37358 |  | `0496f13db47cfd175d9c41cf0e883e25508df1d4b1718680cca9d010a3dc02c9` |
 | `code/empirics/stage_timing.py` | 19771 |  | `4f1a9719d158f7f816dc08ecde4d15f9217147226330626538e607a6f22ee0e8` |
 | `code/empirics/text_numbers.py` | 12217 |  | `494adbc14a699041d413465b07ce077b3d89df4c529a31727672849c808a7c7c` |
-| `code/figstyle.py` | 9573 |  | `2d52c9bfadd5d78d8fe6d1bd4c883c632f26c923bdbc678aa4bd358778377340` |
+| `code/figstyle.py` | 9482 |  | `e2d4c2fd2f5f69a9361bd94e2a1f420f286f49974b5faade8ed65e2b955f0ef4` |
 | `code/out/README.md` | 717 |  | `de5f564c292b6f1e08a22bbe0fe92b09e937abcc0fd319a6a1c8cef1292e3d04` |
 | `code/out/bgp_one_sweep.csv` | 94560 |  | `d78488cd102dce1a0f3af6295bcbb73136eaa5bf9c0602c5b09db7ab7ab72a22` |
 | `code/out/clean_run/A.log` | 144195 |  | `4fb219cc1a3d7ec641132c7f4629d14a98f8962e1fc69caf03e1796624746410` |
